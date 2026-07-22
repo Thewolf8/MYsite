@@ -1,0 +1,241 @@
+{
+  "meta": {
+    "siteName": "LocalLab",
+    "defaultDescription": "LocalLab conçoit des applications Android qui fonctionnent entièrement sur votre appareil. Pas de compte, pas de cloud, pas de suivi, pas de publicité — vos données ne quittent jamais votre téléphone."
+  },
+  "nav": {
+    "home": "Accueil",
+    "applications": "Applications",
+    "inDevelopment": "En développement",
+    "about": "À propos",
+    "privacy": "Confidentialité",
+    "contact": "Contact",
+    "faq": "FAQ"
+  },
+  "common": {
+    "search": "Rechercher",
+    "searchApps": "Rechercher des applications",
+    "download": "Télécharger",
+    "downloadApps": "Télécharger les applications",
+    "openDetails": "Voir les détails",
+    "learnMore": "En savoir plus",
+    "backToApplications": "Retour aux applications",
+    "close": "Fermer",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "language": "Langue",
+    "toggleTheme": "Basculer le mode sombre",
+    "menu": "Menu",
+    "comingSoon": "Bientôt disponible",
+    "published": "Publiée",
+    "inDevelopmentStatus": "En développement",
+    "beta": "Bêta",
+    "notConfigured": "Pas encore configuré",
+    "skipToContent": "Aller au contenu",
+    "loading": "Chargement…",
+    "noResults": "Rien ne correspond à votre recherche. Essayez un autre mot-clé ou filtre."
+  },
+  "privacyBadges": {
+    "offline": "Hors ligne",
+    "noTracking": "Aucun suivi",
+    "noAccount": "Aucun compte",
+    "openSource": "Open source"
+  },
+  "footer": {
+    "tagline": "Des logiciels qui restent sur votre appareil.",
+    "explore": "Explorer",
+    "company": "Organisation",
+    "legal": "Mentions légales",
+    "sourceCode": "Code source",
+    "privacyPolicy": "Politique de confidentialité",
+    "copyright": "© {year} {name}. Tous droits réservés.",
+    "zeroRequests": "Ce site n'effectue aucune requête réseau vers un tiers."
+  },
+  "home": {
+    "eyebrow": "Logiciels Android locaux avant tout",
+    "title": "Vos applications. Votre appareil. Rien d'autre.",
+    "subtitle": "LocalLab conçoit des applications Android compactes et ciblées qui remplissent leur rôle entièrement hors ligne. Aucun compte à créer, aucun serveur qui observe, aucune donnée qui quitte discrètement votre téléphone.",
+    "downloadApps": "Télécharger les applications",
+    "aboutButton": "À propos de LocalLab",
+    "deviceCaption": "0 requête envoyée",
+    "howItWorks": {
+      "eyebrow": "Comment ça marche",
+      "title": "Trois étapes, sans exception",
+      "steps": [
+        {
+          "title": "Installez l'application",
+          "body": "Récupérez l'APK directement, ou depuis une fiche de magasin d'applications. Aucun écran d'inscription ne se met en travers de votre chemin."
+        },
+        {
+          "title": "Tout s'exécute sur l'appareil",
+          "body": "Traitement, stockage et recherche se font localement, avec les ressources de votre téléphone — jamais d'aller-retour vers un serveur."
+        },
+        {
+          "title": "Rien ne sort, jamais",
+          "body": "Aucun SDK d'analyse, aucun rapport de plantage qui rentre à la maison, aucune synchronisation en arrière-plan. Désinstaller supprime tout."
+        }
+      ]
+    },
+    "featured": {
+      "title": "Applications à la une",
+      "viewAll": "Voir toutes les applications"
+    },
+    "latest": {
+      "title": "Dernière version"
+    },
+    "mission": {
+      "quote": "Nous pensons qu'une application doit vous respecter par défaut — pas parce que vous avez trouvé le bon réglage."
+    }
+  },
+  "applications": {
+    "eyebrow": "Applications",
+    "title": "Une seule philosophie, pour chaque application",
+    "subtitle": "Recherchez ou filtrez pour trouver ce dont vous avez besoin. Chaque application listée ici fonctionne entièrement hors ligne.",
+    "searchPlaceholder": "Rechercher par nom, description ou étiquette…",
+    "filters": {
+      "all": "Toutes",
+      "published": "Publiées",
+      "development": "En développement",
+      "utilities": "Utilitaires",
+      "productivity": "Productivité",
+      "education": "Éducation",
+      "tools": "Outils"
+    }
+  },
+  "appDetails": {
+    "version": "Version",
+    "status": "Statut",
+    "category": "Catégorie",
+    "releaseDate": "Date de sortie",
+    "supportedLanguages": "Langues prises en charge",
+    "tags": "Étiquettes",
+    "featuresTitle": "Fonctionnalités",
+    "screenshotsTitle": "Captures d'écran",
+    "permissionsTitle": "Autorisations",
+    "permissionsIntro": "Chaque autorisation demandée par cette application, et la raison précise de son utilisation.",
+    "changelogTitle": "Journal des modifications",
+    "developerNotesTitle": "Notes du développeur",
+    "privacyTitle": "Informations sur la confidentialité",
+    "downloadTitle": "Téléchargement",
+    "notFoundTitle": "Application introuvable",
+    "notFoundBody": "Cette application a peut-être été renommée ou déplacée. Retournez à la liste des applications pour la retrouver."
+  },
+  "inDevelopment": {
+    "eyebrow": "En développement",
+    "title": "Ce qui se prépare",
+    "subtitle": "Un aperçu des applications pas encore publiées. La portée et les délais peuvent encore évoluer.",
+    "expectedFeaturesTitle": "Fonctionnalités prévues",
+    "progressLabel": "Avancement du développement",
+    "expectedRelease": "Sortie prévue",
+    "noApps": "Aucune application en développement n'est listée pour le moment — revenez bientôt."
+  },
+  "about": {
+    "eyebrow": "À propos de LocalLab",
+    "title": "Des logiciels conçus pour être oubliés par Internet",
+    "intro": "LocalLab est un petit studio de logiciels Android construit autour d'une seule contrainte : chaque application doit fonctionner entièrement hors ligne, du premier lancement à la dernière utilisation.",
+    "philosophyTitle": "La philosophie",
+    "philosophyBody": "La plupart des applications demandent une connexion avant même d'avoir gagné votre confiance. Nous faisons l'inverse : une application doit prouver son utilité en n'utilisant que ce qui se trouve déjà sur votre téléphone. Si une fonctionnalité nécessite un serveur, nous trouvons un moyen de la faire fonctionner sur l'appareil, ou nous ne la développons pas.",
+    "offlineTitle": "Pourquoi le hors ligne d'abord",
+    "offlineBody": "Le hors-ligne avant tout n'est pas un argument marketing — c'est une contrainte de conception qui change ce que nous pouvons construire. Elle exclut les comptes, les régies publicitaires et les tableaux de bord d'analyse par construction, et non par simple politique. Une fonctionnalité qui dépend d'un serveur est une fonctionnalité qui peut être coupée, vendue ou réquisitionnée. Une fonctionnalité qui ne dépend que de votre appareil ne peut être aucune de ces choses.",
+    "storyTitle": "Comment LocalLab a commencé",
+    "storyBody": "LocalLab a commencé comme une poignée d'outils personnels conçus pour résoudre des désagréments quotidiens sans confier, en plus, une copie de ces données à une nouvelle entreprise. Des notes, de petits suivis, des utilitaires rapides — le genre d'application qui n'a pas besoin d'une entreprise derrière elle, juste d'un appareil dans votre poche. Les publier était une façon de rendre ce même choix accessible à quiconque le souhaitait.",
+    "values": [
+      {
+        "title": "Confidentialité par construction",
+        "body": "Ce n'est pas un réglage à trouver — il n'existe tout simplement aucun chemin de code qui envoie vos données où que ce soit."
+      },
+      {
+        "title": "Compactes et ciblées",
+        "body": "Chaque application fait bien une seule chose, au lieu d'accumuler des fonctionnalités que personne n'a demandées."
+      },
+      {
+        "title": "Transparentes par défaut",
+        "body": "Les autorisations, le traitement des données et les journaux de modifications sont documentés en langage clair, et non enfouis dans une page de politique."
+      },
+      {
+        "title": "Conçues pour durer",
+        "body": "L'absence de dépendance à un serveur signifie qu'une application installée aujourd'hui fonctionnera exactement de la même façon dans cinq ans."
+      }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Confidentialité",
+    "title": "Ici, la confidentialité n'est pas une fonctionnalité — c'est le fondement",
+    "intro": "Chacun des principes ci-dessous s'applique à chaque application LocalLab, sans exception. Ce n'est pas le résumé d'une politique juridique plus longue ; c'est la politique dans son intégralité.",
+    "principles": [
+      {
+        "title": "Aucun suivi",
+        "body": "Aucune empreinte d'appareil, aucun identifiant publicitaire, aucun SDK tiers qui enregistre discrètement votre usage de l'application."
+      },
+      {
+        "title": "Aucune analyse",
+        "body": "Nous ne collectons aucune statistique d'utilisation, aucun rapport de plantage, aucune donnée comportementale, même anonymisée. Nous ne savons tout simplement pas comment vous utilisez l'application."
+      },
+      {
+        "title": "Aucun cloud",
+        "body": "Il n'existe aucun serveur vers lequel vos données pourraient se synchroniser, parce qu'il n'existe aucun serveur du tout. Rien à pirater, à réquisitionner, ou à fermer discrètement."
+      },
+      {
+        "title": "Aucun compte",
+        "body": "Vous ne créez jamais de profil, ne vérifiez jamais d'e-mail, ne vous connectez jamais. Il n'existe dès le départ aucune identité à laquelle rattacher votre activité."
+      },
+      {
+        "title": "Stockage local uniquement",
+        "body": "Tout ce qu'une application doit retenir est stocké dans l'espace privé de l'application sur votre appareil, et entièrement supprimé lorsque vous la désinstallez."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Nous contacter",
+    "subtitle": "Questions, rapports de bogue ou idées de fonctionnalités — choisissez le canal qui vous convient.",
+    "email": "E-mail",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "x": "X",
+    "telegram": "Telegram",
+    "website": "Site web",
+    "noChannels": "Les canaux de contact sont en cours de mise en place — revenez bientôt."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions fréquentes",
+    "subtitle": "Les questions que l'on nous pose le plus souvent, avec des réponses simples.",
+    "items": [
+      {
+        "q": "Pourquoi vos applications sont-elles hors ligne ?",
+        "a": "Parce qu'une fonctionnalité qui ne communique jamais avec un serveur est une fonctionnalité qui ne peut jamais fuiter, être vendue, ou changer d'avis plus tard sur votre confidentialité. Le hors ligne est une contrainte dans laquelle nous concevons, pas une limitation que nous contournons."
+      },
+      {
+        "q": "Vos applications collectent-elles des données ?",
+        "a": "Non. Aucune application LocalLab ne contient de SDK d'analyse, de service de rapport de plantage, ni d'activité réseau en arrière-plan. Tout ce dont l'application a besoin pour fonctionner reste dans le stockage local de votre appareil."
+      },
+      {
+        "q": "Puis-je faire confiance à LocalLab ?",
+        "a": "La confiance doit se gagner avec des preuves, pas se demander. Les autorisations et le traitement des données de chaque application sont documentés sur sa page de détails, et lorsque le code source est publié, vous êtes libre de le lire vous-même."
+      },
+      {
+        "q": "Où mes données sont-elles stockées ?",
+        "a": "Dans l'espace de stockage privé de l'application, sur votre propre appareil — le même endroit où Android conserve les fichiers locaux de n'importe quelle application. Elles sont supprimées automatiquement lorsque vous désinstallez l'application."
+      },
+      {
+        "q": "Ai-je besoin d'un compte pour utiliser une application ?",
+        "a": "Jamais. Chaque application LocalLab s'ouvre directement sur son écran principal. Il n'y a ni inscription, ni connexion, ni profil d'aucune sorte."
+      },
+      {
+        "q": "Une application cessera-t-elle de fonctionner si LocalLab ferme ?",
+        "a": "Non. Comme rien ne dépend d'un serveur que nous exploitons, une application installée continue de fonctionner exactement comme aujourd'hui, indéfiniment."
+      },
+      {
+        "q": "Comment demander une fonctionnalité ou signaler un bogue ?",
+        "a": "Utilisez le canal de la page de contact qui vous convient le mieux — e-mail ou l'une des plateformes indiquées, lorsqu'elle est configurée."
+      }
+    ]
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "Cette page n'existe pas non plus localement",
+    "body": "La page que vous cherchez a peut-être été déplacée. Essayez la page d'accueil, ou parcourez la liste des applications.",
+    "backHome": "Retour à l'accueil"
+  }
+}

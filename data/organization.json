@@ -1,0 +1,16 @@
+{
+  "name": "LocalLab",
+  "tagline": "Local-first Android software",
+  "logo": "assets/img/logo-placeholder.svg",
+  "logoMark": "assets/img/logo-mark.svg",
+  "email": "hello@example.com",
+  "website": "https://example.com",
+  "copyrightHolder": "LocalLab",
+  "founded": "2024",
+  "social": {
+    "github": "",
+    "linkedin": "",
+    "x": "",
+    "telegram": ""
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="LocalLab">
+  <rect width="512" height="512" rx="112" fill="#14294a"/>
+  <circle cx="256" cy="256" r="92" fill="none" stroke="#2f8f6e" stroke-width="28"/>
+  <circle cx="256" cy="256" r="34" fill="#2f8f6e"/>
+</svg>

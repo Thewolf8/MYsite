@@ -1,0 +1,35 @@
+/* ==========================================================================
+   RTL overrides
+   Most of the site never needs this file: components.css and pages.css use
+   logical properties (margin-inline, inset-inline-start, text-align: start,
+   border-inline-start) that flip automatically when <html dir="rtl">.
+   Only the handful of exceptions that logical properties can't cover live
+   here.
+   ========================================================================== */
+
+[dir="rtl"] body {
+  /* Arabic script benefits from slightly taller line-height at the same font size */
+  line-height: var(--leading-normal);
+}
+
+/* Version numbers, dates and code stay left-to-right even inside RTL text,
+   so "v2.4.1" or a semver changelog never gets its punctuation reordered. */
+[dir="rtl"] .mono,
+[dir="rtl"] .app-card__version,
+[dir="rtl"] .changelog__version,
+[dir="rtl"] .changelog__date {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+}
+
+/* The dropdown caret in the language selector is drawn with a background
+   gradient and is flipped explicitly in components.css; nothing else in the
+   icon set is directional (no arrows implying reading order), so no mirroring
+   is required for icons. */
+
+[dir="rtl"] .filter-pill:hover,
+[dir="rtl"] .navbar__links a:hover {
+  /* logical border-color already applies to the correct side; no change
+     needed, kept here as a documented no-op so future overrides land nearby */
+}

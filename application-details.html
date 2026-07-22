@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  (function () {
+    try {
+      var savedTheme = localStorage.getItem('locallab:theme');
+      var theme = savedTheme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+      var savedLang = localStorage.getItem('locallab:lang');
+      var dirMap = { en: 'ltr', fr: 'ltr', ar: 'rtl' };
+      var lang = (savedLang && dirMap[savedLang]) ? savedLang : 'en';
+      document.documentElement.setAttribute('lang', lang);
+      document.documentElement.setAttribute('dir', dirMap[lang]);
+    } catch (e) {}
+  })();
+</script>
+<title>Application details — LocalLab</title>
+<meta name="description" content="Application details, permissions, screenshots and changelog.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#14294a">
+
+<link rel="stylesheet" href="assets/css/variables.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="common.skipToContent">Skip to content</a>
+<header id="site-navbar" class="navbar"></header>
+
+<main id="main">
+  <div id="appDetailsRoot"></div>
+
+  <div id="appNotFound" class="container not-found" hidden>
+    <p class="eyebrow" data-i18n="appDetails.notFoundTitle">Application not found</p>
+    <h1 data-i18n="appDetails.notFoundTitle">Application not found</h1>
+    <p class="lede" data-i18n="appDetails.notFoundBody">This application may have been renamed or moved. Head back to the applications list to find it.</p>
+    <a class="btn btn--primary" href="applications.html" data-i18n="common.backToApplications">Back to applications</a>
+  </div>
+
+  <section class="section section--tight section--muted">
+    <div class="container">
+      <div class="section-head-row">
+        <h2 data-i18n="home.featured.title">Featured applications</h2>
+      </div>
+      <div class="card-grid" id="relatedApps"></div>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer" class="footer"></footer>
+<script type="module" src="assets/js/pages/application-details.js"></script>
+</body>
+</html>

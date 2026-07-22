@@ -1,0 +1,50 @@
+{
+  "name": "Quiet Tasks",
+  "shortDescription": "A calm to-do list with no notifications you didn't ask for.",
+  "description": [
+    "Quiet Tasks is a minimal task manager for people who find most to-do apps too noisy. There are no streaks to keep, no productivity scores, and no push notifications unless you explicitly set a reminder yourself.",
+    "Tasks are organized into simple lists with due dates and priorities. Everything is stored locally, so your task list opens instantly and works the same on a plane as it does at your desk."
+  ],
+  "version": "1.6.0",
+  "status": "published",
+  "category": "productivity",
+  "tags": ["tasks", "to-do", "offline", "planning"],
+  "icon": "icon.svg",
+  "screenshots": ["screenshots/1.svg", "screenshots/2.svg"],
+  "features": [
+    "Unlimited lists with drag-to-reorder tasks",
+    "Optional due dates and three priority levels",
+    "Local reminders — set by you, never by the app",
+    "Swipe gestures for completing or rescheduling tasks",
+    "One-tap daily view that only shows what's due today"
+  ],
+  "permissions": [
+    {
+      "name": "Storage",
+      "reason": "To save your task lists on your device."
+    },
+    {
+      "name": "Alarms & reminders",
+      "reason": "Only used if you set a reminder time on a task — nothing is scheduled automatically."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.6.0",
+      "date": "2026-04-02",
+      "notes": ["Added swipe-to-reschedule", "Added a daily view widget"]
+    },
+    {
+      "version": "1.5.0",
+      "date": "2025-12-01",
+      "notes": ["Added priority levels", "Improved list reordering animation"]
+    }
+  ],
+  "downloads": [{ "label": "Download APK", "url": "#", "platform": "android" }],
+  "developerNotes": "Quiet Tasks intentionally leaves out gamification. Testing showed that streaks and badges made people anxious about missed days rather than helping them get things done, so none of that made it into the final app.",
+  "privacyNotes": "Reminders are scheduled using Android's local alarm system entirely on-device. No task content is ever transmitted anywhere, because there is nowhere for it to go.",
+  "releaseDate": "2026-04-02",
+  "supportedLanguages": ["en", "fr", "ar"],
+  "featured": true,
+  "privacyBadges": ["offline", "noTracking", "noAccount"]
+}

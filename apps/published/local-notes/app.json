@@ -1,0 +1,52 @@
+{
+  "name": "Local Notes",
+  "shortDescription": "Fast, distraction-free notes that never leave your phone.",
+  "description": [
+    "Local Notes is a plain-text note-taking app built around a single idea: your notes are yours. There's no sync service, no cloud backup prompt, and no account standing between you and a blank page.",
+    "Every note is stored as a plain file in the app's private storage, organized into folders you control. Full-text search runs entirely on-device, so it works instantly even in airplane mode.",
+    "Markdown formatting, quick checklists, and a distraction-free writing mode round out the core experience — without ever asking for a network permission."
+  ],
+  "version": "2.4.1",
+  "status": "published",
+  "category": "productivity",
+  "tags": ["notes", "markdown", "offline", "writing"],
+  "icon": "icon.svg",
+  "screenshots": ["screenshots/1.svg", "screenshots/2.svg", "screenshots/3.svg"],
+  "features": [
+    "Full markdown support with a live preview",
+    "Instant on-device full-text search across every note",
+    "Folders and tags to organize notes your way",
+    "Quick checklists for lightweight to-do lists",
+    "Export any note as a plain .md or .txt file"
+  ],
+  "permissions": [
+    {
+      "name": "Storage",
+      "reason": "To save your notes as files in the app's private folder, and to let you export a note when you choose to."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "2.4.1",
+      "date": "2026-05-10",
+      "notes": ["Fixed a rare crash when searching very large folders", "Improved search speed on older devices"]
+    },
+    {
+      "version": "2.4.0",
+      "date": "2026-02-18",
+      "notes": ["Added checklist blocks", "Added folder colors", "Small performance improvements to the editor"]
+    },
+    {
+      "version": "2.3.0",
+      "date": "2025-10-02",
+      "notes": ["Introduced tags alongside folders", "Redesigned the note list for easier scanning"]
+    }
+  ],
+  "downloads": [{ "label": "Download APK", "url": "#", "platform": "android" }],
+  "developerNotes": "Local Notes started as a personal tool for keeping meeting notes without a laptop. The plain-file storage format was a deliberate choice — it means your notes are just files, readable by any text editor, with no proprietary format locking them in.",
+  "privacyNotes": "Local Notes requests exactly one permission: storage, used only to read and write your own note files. There is no analytics library in the app and no network permission requested at all.",
+  "releaseDate": "2026-05-10",
+  "supportedLanguages": ["en", "fr", "ar"],
+  "featured": true,
+  "privacyBadges": ["offline", "noTracking", "noAccount"]
+}

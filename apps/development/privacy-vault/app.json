@@ -1,0 +1,18 @@
+{
+  "name": "Privacy Vault",
+  "shortDescription": "An encrypted, offline vault for the files you'd rather keep private.",
+  "description": [
+    "Privacy Vault will let you move sensitive photos and documents into an encrypted, PIN-protected space on your device — hidden from your regular gallery and file browser, and unreadable without the vault open."
+  ],
+  "category": "utilities",
+  "tags": ["encryption", "files", "security"],
+  "icon": "icon.svg",
+  "expectedFeatures": [
+    "On-device AES-256 encryption for files you add to the vault",
+    "PIN or biometric unlock",
+    "Hidden from the system gallery and file picker",
+    "Secure delete for originals once they're moved into the vault"
+  ],
+  "developmentProgress": 45,
+  "expectedRelease": "Q1 2027"
+}

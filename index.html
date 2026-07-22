@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  (function () {
+    try {
+      var savedTheme = localStorage.getItem('locallab:theme');
+      var theme = savedTheme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+      var savedLang = localStorage.getItem('locallab:lang');
+      var dirMap = { en: 'ltr', fr: 'ltr', ar: 'rtl' };
+      var lang = (savedLang && dirMap[savedLang]) ? savedLang : 'en';
+      document.documentElement.setAttribute('lang', lang);
+      document.documentElement.setAttribute('dir', dirMap[lang]);
+    } catch (e) {}
+  })();
+</script>
+<title>LocalLab — Your apps. Your device. Nothing else.</title>
+<meta name="description" content="LocalLab builds Android apps that run entirely on your device. No accounts, no cloud, no tracking, no ads — your data never leaves your phone." data-i18n-content="meta.defaultDescription">
+<link rel="canonical" href="https://example.com/index.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="LocalLab — Local-first Android software">
+<meta property="og:description" content="No accounts, no cloud, no tracking. Your data never leaves your phone.">
+<meta property="og:image" content="assets/img/logo-placeholder.svg">
+<meta property="og:url" content="https://example.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LocalLab — Local-first Android software">
+<meta name="twitter:description" content="No accounts, no cloud, no tracking. Your data never leaves your phone.">
+<meta name="twitter:image" content="assets/img/logo-placeholder.svg">
+
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#14294a">
+
+<link rel="stylesheet" href="assets/css/variables.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/rtl.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "LocalLab",
+  "url": "https://example.com/",
+  "logo": "https://example.com/assets/img/logo-placeholder.svg",
+  "description": "LocalLab builds Android apps that run entirely on-device, with no accounts, cloud services, or tracking."
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="common.skipToContent">Skip to content</a>
+<header id="site-navbar" class="navbar"></header>
+
+<main id="main">
+  <section class="container hero">
+    <div class="reveal">
+      <p class="eyebrow" data-i18n="home.eyebrow">Local-first Android software</p>
+      <h1 data-i18n="home.title">Your apps. Your device. Nothing else.</h1>
+      <p class="lede" data-i18n="home.subtitle">LocalLab builds small, focused Android apps that do their job fully offline. No account to create, no server watching, no data quietly leaving your phone.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="applications.html" data-i18n="home.downloadApps">Download apps</a>
+        <a class="btn btn--ghost" href="about.html" data-i18n="home.aboutButton">About LocalLab</a>
+      </div>
+    </div>
+    <div class="hero__device-wrap reveal">
+      <div class="hero__device">
+        <svg class="hero__device-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><circle cx="12" cy="18" r="0.6" fill="currentColor"/></svg>
+        <span class="hero__device-caption mono" data-i18n="home.deviceCaption">0 requests sent</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight section--muted">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <p class="eyebrow" style="justify-content:center" data-i18n="home.howItWorks.eyebrow">How it works</p>
+        <h2 data-i18n="home.howItWorks.title">Three steps, no exceptions</h2>
+      </div>
+      <div class="steps">
+        <div class="card step reveal">
+          <span class="step__num mono">01</span>
+          <h3 data-i18n="home.howItWorks.steps.0.title">Install the app</h3>
+          <p data-i18n="home.howItWorks.steps.0.body">Get the APK directly, or from an app store listing. No sign-up screen stands between you and using it.</p>
+        </div>
+        <div class="card step reveal">
+          <span class="step__num mono">02</span>
+          <h3 data-i18n="home.howItWorks.steps.1.title">Everything runs on-device</h3>
+          <p data-i18n="home.howItWorks.steps.1.body">Processing, storage and search all happen locally, using your phone's own resources — no server round-trip, ever.</p>
+        </div>
+        <div class="card step reveal">
+          <span class="step__num mono">03</span>
+          <h3 data-i18n="home.howItWorks.steps.2.title">Nothing leaves, ever</h3>
+          <p data-i18n="home.howItWorks.steps.2.body">There is no analytics SDK, no crash reporter phoning home, no background sync. Uninstalling removes everything.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head-row reveal">
+        <h2 data-i18n="home.featured.title">Featured applications</h2>
+        <a href="applications.html" data-i18n="home.featured.viewAll">View all applications</a>
+      </div>
+      <div class="card-grid reveal" id="featuredApps"></div>
+    </div>
+  </section>
+
+  <section class="section section--tight section--muted">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 data-i18n="home.latest.title">Latest release</h2>
+      </div>
+      <div class="reveal" id="latestApp"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="callout reveal">
+        <p data-i18n="home.mission.quote">We think an app should respect you by default — not because you found the right setting.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer" class="footer"></footer>
+<script type="module" src="assets/js/pages/home.js"></script>
+</body>
+</html>

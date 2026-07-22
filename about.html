@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  (function () {
+    try {
+      var savedTheme = localStorage.getItem('locallab:theme');
+      var theme = savedTheme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+      var savedLang = localStorage.getItem('locallab:lang');
+      var dirMap = { en: 'ltr', fr: 'ltr', ar: 'rtl' };
+      var lang = (savedLang && dirMap[savedLang]) ? savedLang : 'en';
+      document.documentElement.setAttribute('lang', lang);
+      document.documentElement.setAttribute('dir', dirMap[lang]);
+    } catch (e) {}
+  })();
+</script>
+<title>About — LocalLab</title>
+<meta name="description" content="LocalLab is a small Android software studio built around one constraint: every application must work completely offline." data-i18n-content="about.intro">
+<link rel="canonical" href="https://example.com/about.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#14294a">
+
+<link rel="stylesheet" href="assets/css/variables.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="common.skipToContent">Skip to content</a>
+<header id="site-navbar" class="navbar"></header>
+
+<main id="main">
+  <section class="container page-head">
+    <p class="eyebrow" data-i18n="about.eyebrow">About LocalLab</p>
+    <h1 data-i18n="about.title">Software built to be forgotten by the internet</h1>
+    <p class="lede story" data-i18n="about.intro">LocalLab is a small Android software studio built around one constraint: every application must work completely offline, from first launch to last use.</p>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container value-grid">
+      <div class="card value-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 8.4 8 11 4.6-2.6 8-6 8-11V5l-8-3Z"/></svg>
+        <h3 data-i18n="about.values.0.title">Privacy by construction</h3>
+        <p data-i18n="about.values.0.body">Not a setting to find — there's simply no code path that sends your data anywhere.</p>
+      </div>
+      <div class="card value-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3 data-i18n="about.values.1.title">Small and focused</h3>
+        <p data-i18n="about.values.1.body">Every app does one thing well instead of accumulating features nobody asked for.</p>
+      </div>
+      <div class="card value-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v2M16 4v2"/></svg>
+        <h3 data-i18n="about.values.2.title">Transparent by default</h3>
+        <p data-i18n="about.values.2.body">Permissions, data handling and changelogs are documented in plain language, not buried in a policy page.</p>
+      </div>
+      <div class="card value-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5-3 8-6.5 8-12V5l-8-3-8 3v5c0 5.5 3 9 8 12Z"/></svg>
+        <h3 data-i18n="about.values.3.title">Built to last</h3>
+        <p data-i18n="about.values.3.body">No dependency on a backend means an app installed today still works exactly the same in five years.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--muted">
+    <div class="container story">
+      <h2 data-i18n="about.philosophyTitle">The philosophy</h2>
+      <p data-i18n="about.philosophyBody">Most apps ask for a connection before they've earned your trust. We flip that: an app has to prove it's useful using only what's already on your phone. If a feature needs a server, we either find an on-device way to do it, or we don't build it.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container story">
+      <h2 data-i18n="about.offlineTitle">Why offline-first</h2>
+      <p data-i18n="about.offlineBody">Offline-first isn't a marketing angle — it's a design constraint that changes what we can build. It rules out accounts, ad networks and analytics dashboards by construction, not by policy. A feature that depends on a server is a feature that can be switched off, sold, or subpoenaed. A feature that only depends on your device can't be any of those things.</p>
+    </div>
+  </section>
+
+  <section class="section section--muted">
+    <div class="container story">
+      <h2 data-i18n="about.storyTitle">How LocalLab started</h2>
+      <p data-i18n="about.storyBody">LocalLab began as a handful of personal tools built to solve everyday annoyances without handing yet another company a copy of the data behind them. Notes, small trackers, quick utilities — the kind of app that doesn't need a company behind it, just a device in your pocket. Publishing them was a way to make that same choice available to anyone who wanted it.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer" class="footer"></footer>
+<script type="module">
+  import { initPage } from './assets/js/main.js';
+  initPage('about.html');
+</script>
+</body>
+</html>

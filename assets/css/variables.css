@@ -1,0 +1,122 @@
+/* ==========================================================================
+   LocalLab Design Tokens
+   Change values here to re-theme the entire site. Nothing below this file
+   should contain a hardcoded color, spacing, radius or shadow value.
+   ========================================================================== */
+
+:root {
+  /* ---- Brand palette -----------------------------------------------------
+     Deep Blue / Dark Gray / White / Soft Green / Light Gray, as specified.
+  --------------------------------------------------------------------------*/
+  --color-navy-900: #0c1626;   /* deep blue, near-ink: headings, dark surfaces */
+  --color-navy-700: #14294a;   /* deep blue: brand primary */
+  --color-navy-500: #1f3d6b;   /* interactive blue: links, hover states */
+  --color-slate-900: #262b31;  /* dark gray: body text */
+  --color-slate-600: #565f6b;  /* dark gray, muted: secondary text */
+  --color-slate-300: #a7afb9;  /* placeholders, disabled text */
+  --color-white: #ffffff;
+  --color-mist-100: #f4f6f8;   /* light gray: page background */
+  --color-mist-200: #e9edf1;   /* light gray: subtle fills */
+  --color-cloud-300: #dde2e8;  /* light gray: borders/dividers */
+  --color-green-600: #2f8f6e;  /* soft green: privacy/success accent */
+  --color-green-100: #e3f3ec;  /* soft green tint: badge fills */
+  --color-amber-600: #a8710f;  /* used sparingly for "in development" status */
+  --color-amber-100: #f7ecd8;
+
+  /* ---- Semantic aliases (what components should reference) --------------*/
+  --color-bg: var(--color-mist-100);
+  --color-surface: var(--color-white);
+  --color-border: var(--color-cloud-300);
+  --color-text: var(--color-slate-900);
+  --color-text-muted: var(--color-slate-600);
+  --color-text-on-brand: var(--color-white);
+  --color-brand: var(--color-navy-700);
+  --color-brand-strong: var(--color-navy-900);
+  --color-accent: var(--color-navy-500);
+  --color-privacy: var(--color-green-600);
+  --color-privacy-bg: var(--color-green-100);
+  --color-progress-bg: var(--color-mist-200);
+  --focus-ring: #1f3d6b;
+
+  /* ---- Typography ---------------------------------------------------------
+     No external font requests, on purpose: LocalLab doesn't even ask your
+     browser to call a third-party font CDN. See /assets/css/base.css.
+  --------------------------------------------------------------------------*/
+  --font-display: ui-sans-serif, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-body: -apple-system, "Segoe UI", Roboto, ui-sans-serif, Arial, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", Menlo, Consolas, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.375rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: 3rem;
+  --text-4xl: 3.75rem;
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.6;
+
+  /* ---- Spacing scale ------------------------------------------------------*/
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* ---- Shape ---------------------------------------------------------------*/
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* ---- Elevation (navy-tinted, never pure black) ---------------------------*/
+  --shadow-sm: 0 2px 8px rgba(12, 22, 38, 0.06);
+  --shadow-md: 0 8px 24px rgba(12, 22, 38, 0.08);
+  --shadow-lg: 0 24px 56px rgba(12, 22, 38, 0.14);
+
+  /* ---- Motion ----------------------------------------------------------------*/
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 240ms;
+  --dur-slow: 480ms;
+
+  /* ---- Layout ------------------------------------------------------------------*/
+  --container-max: 1180px;
+  --container-pad: var(--space-5);
+  --nav-height: 72px;
+}
+
+/* ---- Dark theme (Theme Toggle) --------------------------------------------- */
+[data-theme="dark"] {
+  --color-bg: #0b1420;
+  --color-surface: #101c2c;
+  --color-border: #223349;
+  --color-text: #e7ecf2;
+  --color-text-muted: #93a1b3;
+  --color-brand: #6d93c9;
+  --color-brand-strong: #ffffff;
+  --color-accent: #7fa8e0;
+  --color-privacy: #59c79c;
+  --color-privacy-bg: rgba(89, 199, 156, 0.12);
+  --color-progress-bg: #182739;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.4);
+  --focus-ring: #7fa8e0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+  }
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  (function () {
+    try {
+      var savedTheme = localStorage.getItem('locallab:theme');
+      var theme = savedTheme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+      var savedLang = localStorage.getItem('locallab:lang');
+      var dirMap = { en: 'ltr', fr: 'ltr', ar: 'rtl' };
+      var lang = (savedLang && dirMap[savedLang]) ? savedLang : 'en';
+      document.documentElement.setAttribute('lang', lang);
+      document.documentElement.setAttribute('dir', dirMap[lang]);
+    } catch (e) {}
+  })();
+</script>
+<title>Page not found — LocalLab</title>
+<meta name="description" content="This page could not be found.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#14294a">
+
+<link rel="stylesheet" href="assets/css/variables.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+<header id="site-navbar" class="navbar"></header>
+
+<main id="main">
+  <section class="container not-found">
+    <p class="eyebrow" data-i18n="notFound.eyebrow">404</p>
+    <h1 data-i18n="notFound.title">This page doesn't exist locally either</h1>
+    <p class="lede" data-i18n="notFound.body">The page you're looking for may have moved. Try the homepage, or search the applications list.</p>
+    <a class="btn btn--primary" href="index.html" data-i18n="notFound.backHome">Back to home</a>
+  </section>
+</main>
+
+<footer id="site-footer" class="footer"></footer>
+<script type="module">
+  import { initPage } from './assets/js/main.js';
+  initPage('');
+</script>
+</body>
+</html>

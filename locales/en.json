@@ -1,0 +1,241 @@
+{
+  "meta": {
+    "siteName": "LocalLab",
+    "defaultDescription": "LocalLab builds Android apps that run entirely on your device. No accounts, no cloud, no tracking, no ads — your data never leaves your phone."
+  },
+  "nav": {
+    "home": "Home",
+    "applications": "Applications",
+    "inDevelopment": "In Development",
+    "about": "About",
+    "privacy": "Privacy",
+    "contact": "Contact",
+    "faq": "FAQ"
+  },
+  "common": {
+    "search": "Search",
+    "searchApps": "Search applications",
+    "download": "Download",
+    "downloadApps": "Download apps",
+    "openDetails": "Open details",
+    "learnMore": "Learn more",
+    "backToApplications": "Back to applications",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "language": "Language",
+    "toggleTheme": "Toggle dark mode",
+    "menu": "Menu",
+    "comingSoon": "Coming soon",
+    "published": "Published",
+    "inDevelopmentStatus": "In development",
+    "beta": "Beta",
+    "notConfigured": "Not configured yet",
+    "skipToContent": "Skip to content",
+    "loading": "Loading…",
+    "noResults": "Nothing matches your search. Try a different keyword or filter."
+  },
+  "privacyBadges": {
+    "offline": "Offline",
+    "noTracking": "No tracking",
+    "noAccount": "No account",
+    "openSource": "Open source"
+  },
+  "footer": {
+    "tagline": "Software that stays on your device.",
+    "explore": "Explore",
+    "company": "Company",
+    "legal": "Legal",
+    "sourceCode": "Source code",
+    "privacyPolicy": "Privacy policy",
+    "copyright": "© {year} {name}. All rights reserved.",
+    "zeroRequests": "This site makes zero third-party network requests."
+  },
+  "home": {
+    "eyebrow": "Local-first Android software",
+    "title": "Your apps. Your device. Nothing else.",
+    "subtitle": "LocalLab builds small, focused Android apps that do their job fully offline. No account to create, no server watching, no data quietly leaving your phone.",
+    "downloadApps": "Download apps",
+    "aboutButton": "About LocalLab",
+    "deviceCaption": "0 requests sent",
+    "howItWorks": {
+      "eyebrow": "How it works",
+      "title": "Three steps, no exceptions",
+      "steps": [
+        {
+          "title": "Install the app",
+          "body": "Get the APK directly, or from an app store listing. No sign-up screen stands between you and using it."
+        },
+        {
+          "title": "Everything runs on-device",
+          "body": "Processing, storage and search all happen locally, using your phone's own resources — no server round-trip, ever."
+        },
+        {
+          "title": "Nothing leaves, ever",
+          "body": "There is no analytics SDK, no crash reporter phoning home, no background sync. Uninstalling removes everything."
+        }
+      ]
+    },
+    "featured": {
+      "title": "Featured applications",
+      "viewAll": "View all applications"
+    },
+    "latest": {
+      "title": "Latest release"
+    },
+    "mission": {
+      "quote": "We think an app should respect you by default — not because you found the right setting."
+    }
+  },
+  "applications": {
+    "eyebrow": "Applications",
+    "title": "Every app, one philosophy",
+    "subtitle": "Search or filter to find what you need. Every application listed here runs fully offline.",
+    "searchPlaceholder": "Search by name, description or tag…",
+    "filters": {
+      "all": "All",
+      "published": "Published",
+      "development": "In development",
+      "utilities": "Utilities",
+      "productivity": "Productivity",
+      "education": "Education",
+      "tools": "Tools"
+    }
+  },
+  "appDetails": {
+    "version": "Version",
+    "status": "Status",
+    "category": "Category",
+    "releaseDate": "Release date",
+    "supportedLanguages": "Supported languages",
+    "tags": "Tags",
+    "featuresTitle": "Features",
+    "screenshotsTitle": "Screenshots",
+    "permissionsTitle": "Permissions",
+    "permissionsIntro": "Every permission this app requests, and exactly why it needs it.",
+    "changelogTitle": "Changelog",
+    "developerNotesTitle": "Developer notes",
+    "privacyTitle": "Privacy information",
+    "downloadTitle": "Download",
+    "notFoundTitle": "Application not found",
+    "notFoundBody": "This application may have been renamed or moved. Head back to the applications list to find it."
+  },
+  "inDevelopment": {
+    "eyebrow": "In development",
+    "title": "What's being built next",
+    "subtitle": "Early looks at applications that aren't released yet. Scope and timelines can still change.",
+    "expectedFeaturesTitle": "Expected features",
+    "progressLabel": "Development progress",
+    "expectedRelease": "Expected release",
+    "noApps": "Nothing in development is listed right now — check back soon."
+  },
+  "about": {
+    "eyebrow": "About LocalLab",
+    "title": "Software built to be forgotten by the internet",
+    "intro": "LocalLab is a small Android software studio built around one constraint: every application must work completely offline, from first launch to last use.",
+    "philosophyTitle": "The philosophy",
+    "philosophyBody": "Most apps ask for a connection before they've earned your trust. We flip that: an app has to prove it's useful using only what's already on your phone. If a feature needs a server, we either find an on-device way to do it, or we don't build it.",
+    "offlineTitle": "Why offline-first",
+    "offlineBody": "Offline-first isn't a marketing angle — it's a design constraint that changes what we can build. It rules out accounts, ad networks and analytics dashboards by construction, not by policy. A feature that depends on a server is a feature that can be switched off, sold, or subpoenaed. A feature that only depends on your device can't be any of those things.",
+    "storyTitle": "How LocalLab started",
+    "storyBody": "LocalLab began as a handful of personal tools built to solve everyday annoyances without handing yet another company a copy of the data behind them. Notes, small trackers, quick utilities — the kind of app that doesn't need a company behind it, just a device in your pocket. Publishing them was a way to make that same choice available to anyone who wanted it.",
+    "values": [
+      {
+        "title": "Privacy by construction",
+        "body": "Not a setting to find — there's simply no code path that sends your data anywhere."
+      },
+      {
+        "title": "Small and focused",
+        "body": "Every app does one thing well instead of accumulating features nobody asked for."
+      },
+      {
+        "title": "Transparent by default",
+        "body": "Permissions, data handling and changelogs are documented in plain language, not buried in a policy page."
+      },
+      {
+        "title": "Built to last",
+        "body": "No dependency on a backend means an app installed today still works exactly the same in five years."
+      }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Privacy",
+    "title": "Privacy isn't a feature here — it's the foundation",
+    "intro": "Every principle below applies to every LocalLab application, without exception. This isn't a summary of a longer legal policy; it's the whole policy.",
+    "principles": [
+      {
+        "title": "No tracking",
+        "body": "No device fingerprinting, no advertising identifiers, no third-party SDKs quietly logging how you use the app."
+      },
+      {
+        "title": "No analytics",
+        "body": "We don't collect usage statistics, crash reports, or behavioral data of any kind — even anonymized. We simply don't know how you use the app."
+      },
+      {
+        "title": "No cloud",
+        "body": "There's no server for your data to sync to, because there's no server at all. Nothing to breach, subpoena, or quietly shut down."
+      },
+      {
+        "title": "No accounts",
+        "body": "You never create a profile, verify an email, or sign in. There's no identity to attach your activity to in the first place."
+      },
+      {
+        "title": "Local storage only",
+        "body": "Anything an app needs to remember is stored in the app's own private storage on your device, and removed completely when you uninstall it."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Get in touch",
+    "subtitle": "Questions, bug reports, or feature ideas — pick whichever channel you prefer.",
+    "email": "Email",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "x": "X",
+    "telegram": "Telegram",
+    "website": "Website",
+    "noChannels": "Contact channels are being set up — please check back soon."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions",
+    "subtitle": "The questions we hear most, answered plainly.",
+    "items": [
+      {
+        "q": "Why are your apps offline?",
+        "a": "Because a feature that never talks to a server is a feature that can never leak, get sold, or change its mind about your privacy later. Offline is a constraint we design within, not a limitation we work around."
+      },
+      {
+        "q": "Do your apps collect any data?",
+        "a": "No. There's no analytics SDK, no crash reporting service, and no background network activity in any LocalLab app. Anything the app needs to function stays in local storage on your device."
+      },
+      {
+        "q": "Can I trust LocalLab?",
+        "a": "Trust should be earned with evidence, not asked for. Every app's permissions and data handling are documented on its details page, and where source code is published, you're welcome to read it yourself."
+      },
+      {
+        "q": "Where is my data stored?",
+        "a": "Inside the app's private storage on your own device — the same place Android keeps any app's local files. It's removed automatically when you uninstall the app."
+      },
+      {
+        "q": "Do I need an account to use an app?",
+        "a": "Never. Every LocalLab app opens straight to its main screen. There is no sign-up, login, or profile of any kind."
+      },
+      {
+        "q": "Will an app stop working if LocalLab shuts down?",
+        "a": "No. Because nothing depends on a server we run, an installed app keeps working exactly as it does today, indefinitely."
+      },
+      {
+        "q": "How do I request a feature or report a bug?",
+        "a": "Use whichever channel on the contact page suits you best — email or one of the linked platforms, when configured."
+      }
+    ]
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "This page doesn't exist locally either",
+    "body": "The page you're looking for may have moved. Try the homepage, or search the applications list.",
+    "backHome": "Back to home"
+  }
+}
