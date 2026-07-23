@@ -1,5 +1,5 @@
 import { SUPPORTED_LOCALES, getLang, setLang, translateSubtree } from '../i18n.js';
-import { getOrganization } from '../org.js';
+import { getOrganization, brandNameHtml } from '../org.js';
 import { ICON_SUN, ICON_MOON, ICON_MENU } from '../icons.js';
 import { bindThemeToggle } from '../theme.js';
 
@@ -23,7 +23,7 @@ export async function renderNavbar(mount, activeHref) {
     <div class="container navbar__inner">
       <a class="navbar__brand" href="index.html">
         ${org.logoMark ? `<img src="${org.logoMark}" alt="" width="28" height="28">` : ''}
-        <span>${org.name || 'LocalLab'}</span>
+        <span>${brandNameHtml(org.name || 'LocalLab')}</span>
       </a>
       <button class="navbar__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" data-i18n-aria-label="common.menu" aria-label="Menu">
         ${ICON_MENU}

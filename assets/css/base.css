@@ -60,19 +60,6 @@ button { font-family: inherit; }
   border-radius: 4px;
 }
 
-.skip-link {
-  position: absolute;
-  inset-inline-start: var(--space-4);
-  top: -48px;
-  background: var(--color-brand-strong);
-  color: #fff;
-  padding: var(--space-3) var(--space-5);
-  border-radius: var(--radius-sm);
-  z-index: 1000;
-  transition: top var(--dur-fast) var(--ease-standard);
-}
-.skip-link:focus { top: var(--space-4); }
-
 .visually-hidden {
   position: absolute !important;
   width: 1px; height: 1px;

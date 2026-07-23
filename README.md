@@ -170,8 +170,8 @@ this one file and the navbar, footer, contact page, and SEO tags all update:
 ```json
 {
   "name": "LocalLab",
-  "logo": "/assets/img/logo-placeholder.svg",
-  "logoMark": "/assets/img/logo-mark.svg",
+  "logo": "assets/img/logo-full.png",
+  "logoMark": "assets/img/logo-mark.png",
   "email": "hello@example.com",
   "website": "https://example.com",
   "copyrightHolder": "LocalLab",
@@ -184,10 +184,19 @@ this one file and the navbar, footer, contact page, and SEO tags all update:
 }
 ```
 
-- **Logo**: replace `assets/img/logo-mark.svg` (square mark used in the
-  navbar/footer) and `assets/img/logo-placeholder.svg` (wordmark lockup,
-  used as the placeholder social-share image) with your real artwork, or
-  point `logo`/`logoMark` at new filenames.
+- **Logo**: `assets/img/logo-mark.png` (the house-and-dot mark, used in the
+  navbar/footer) and `assets/img/logo-full.png` (the full lockup with the
+  wordmark, used for social-share previews) are the real LocalLab logo
+  artwork. To swap in new artwork later, replace those two files (or point
+  `logo`/`logoMark` at new filenames) — the mark should keep its own dark
+  background baked in, since it's shown at a fixed small size next to text
+  rather than tinted by CSS.
+- **The "LocalLab" wordmark**: the navbar and footer render the org name as
+  two colors — "Local" in the page's normal text color, the rest in the
+  signature blue — matching the logo's own lettering. This only kicks in
+  when `name` starts with `"Local"`; renaming the org to anything else falls
+  back to plain single-color text automatically (see `brandNameHtml()` in
+  `assets/js/org.js`).
 - **Email**: change `email`. Leave it as an empty string to hide the email
   entry entirely on the contact page and footer.
 - **Social links**: fill in any of `github` / `linkedin` / `x` / `telegram`.
@@ -196,9 +205,9 @@ this one file and the navbar, footer, contact page, and SEO tags all update:
   what's configured" rule.
 - **Favicons / app icons**: `assets/img/favicon-32.png`,
   `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, and the root
-  `favicon.ico` were generated from `logo-mark.svg`. If you change the mark,
-  regenerate them with any SVG-to-PNG tool (e.g. `rsvg-convert`, Inkscape, or
-  an online favicon generator) at the same sizes.
+  `favicon.ico` were all generated from the logo mark. If you change the
+  mark, regenerate them at the same sizes (any image tool that can resize a
+  PNG works — no vector source is required).
 
 ## 5. Changing translations
 
@@ -234,6 +243,13 @@ rendered by JavaScript and looked up through the `t('some.key')` helper in
 
 ## 6. Design notes
 
+- **Palette matches the logo.** `assets/css/variables.css` defines the
+  whole color system as near-black (`--color-ink-900/700`) plus one
+  signature blue (`--color-blue-600`, sampled from the logo mark) — the same
+  blue is reused for links, buttons, privacy badges, checkmarks, and the
+  containment-ring motif, so there's one accent color site-wide, not a mix.
+  Dark mode's background goes true near-black, which is the theme that looks
+  closest to the logo artwork itself.
 - **No third-party requests.** There's no Google Fonts link, no analytics
   snippet, no CDN dependency anywhere in the page source — everything is
   either inline or same-origin. Fonts use each platform's own system font
@@ -274,8 +290,7 @@ command to configure.
 - Lazy-loaded images (`loading="lazy"`) on every card, screenshot, and
   gallery thumbnail.
 - `prefers-reduced-motion` respected everywhere animation is used.
-- Semantic landmarks (`<header>`, `<main>`, `<footer>`), a skip-to-content
-  link, visible focus rings, and `aria-*` attributes on interactive widgets
+- Semantic landmarks (`<header>`, `<main>`, `<footer>`), visible focus rings, and `aria-*` attributes on interactive widgets
   (navbar toggle, language selector, filters, FAQ accordion, lightbox).
 - Per-page `<title>`, meta description, Open Graph and Twitter Card tags;
   Organization structured data (JSON-LD) on the home page.

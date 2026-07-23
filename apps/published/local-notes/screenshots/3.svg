@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640" role="img" aria-label="Search">
   <rect width="360" height="640" fill="#f4f6f8"/>
-  <rect x="0" y="0" width="360" height="64" fill="#14294a"/>
+  <rect x="0" y="0" width="360" height="64" fill="#17181a"/>
   <text x="24" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Local Notes</text>
   <rect x="24" y="96" width="312" height="18" rx="4" fill="#dde2e8"/>
   <rect x="24" y="128" width="260" height="14" rx="4" fill="#e9edf1"/>
@@ -10,6 +10,6 @@
   <rect x="24" y="264" width="312" height="1" fill="#dde2e8"/>
   <rect x="24" y="288" width="312" height="18" rx="4" fill="#dde2e8"/>
   <rect x="24" y="320" width="280" height="14" rx="4" fill="#e9edf1"/>
-  <circle cx="312" cy="580" r="26" fill="#2f8f6e"/>
+  <circle cx="312" cy="580" r="26" fill="#1868f8"/>
   <text x="180" y="620" font-family="Arial, sans-serif" font-size="12" fill="#a7afb9" text-anchor="middle">Search — placeholder</text>
 </svg>

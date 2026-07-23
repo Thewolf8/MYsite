@@ -6,11 +6,15 @@
 
 :root {
   /* ---- Brand palette -----------------------------------------------------
-     Deep Blue / Dark Gray / White / Soft Green / Light Gray, as specified.
+     Black / White / Signature Blue, matched to the LocalLab logo (the
+     house-and-dot mark). Blue is sampled directly from the logo artwork
+     (#1868f8) and is the ONE accent color used everywhere — for links,
+     buttons, privacy badges, checkmarks, and the "containment ring" motif.
   --------------------------------------------------------------------------*/
-  --color-navy-900: #0c1626;   /* deep blue, near-ink: headings, dark surfaces */
-  --color-navy-700: #14294a;   /* deep blue: brand primary */
-  --color-navy-500: #1f3d6b;   /* interactive blue: links, hover states */
+  --color-ink-900: #0a0a0a;    /* near-black: headings, dark surfaces, footer */
+  --color-ink-700: #17181a;    /* near-black: brand primary (buttons) */
+  --color-blue-600: #1868f8;   /* signature blue, sampled from the logo mark */
+  --color-blue-100: #e6f0ff;   /* light blue tint: badge fills */
   --color-slate-900: #262b31;  /* dark gray: body text */
   --color-slate-600: #565f6b;  /* dark gray, muted: secondary text */
   --color-slate-300: #a7afb9;  /* placeholders, disabled text */
@@ -18,8 +22,6 @@
   --color-mist-100: #f4f6f8;   /* light gray: page background */
   --color-mist-200: #e9edf1;   /* light gray: subtle fills */
   --color-cloud-300: #dde2e8;  /* light gray: borders/dividers */
-  --color-green-600: #2f8f6e;  /* soft green: privacy/success accent */
-  --color-green-100: #e3f3ec;  /* soft green tint: badge fills */
   --color-amber-600: #a8710f;  /* used sparingly for "in development" status */
   --color-amber-100: #f7ecd8;
 
@@ -30,13 +32,15 @@
   --color-text: var(--color-slate-900);
   --color-text-muted: var(--color-slate-600);
   --color-text-on-brand: var(--color-white);
-  --color-brand: var(--color-navy-700);
-  --color-brand-strong: var(--color-navy-900);
-  --color-accent: var(--color-navy-500);
-  --color-privacy: var(--color-green-600);
-  --color-privacy-bg: var(--color-green-100);
+  --color-brand: var(--color-ink-700);
+  --color-brand-strong: var(--color-ink-900);
+  --color-brand-hover: var(--color-ink-900);
+  --color-footer-bg: var(--color-ink-900);
+  --color-accent: var(--color-blue-600);
+  --color-privacy: var(--color-blue-600);
+  --color-privacy-bg: var(--color-blue-100);
   --color-progress-bg: var(--color-mist-200);
-  --focus-ring: #1f3d6b;
+  --focus-ring: var(--color-blue-600);
 
   /* ---- Typography ---------------------------------------------------------
      No external font requests, on purpose: LocalLab doesn't even ask your
@@ -77,10 +81,10 @@
   --radius-lg: 24px;
   --radius-pill: 999px;
 
-  /* ---- Elevation (navy-tinted, never pure black) ---------------------------*/
-  --shadow-sm: 0 2px 8px rgba(12, 22, 38, 0.06);
-  --shadow-md: 0 8px 24px rgba(12, 22, 38, 0.08);
-  --shadow-lg: 0 24px 56px rgba(12, 22, 38, 0.14);
+  /* ---- Elevation (neutral black, never navy-tinted) ---------------------------*/
+  --shadow-sm: 0 2px 8px rgba(10, 10, 10, 0.06);
+  --shadow-md: 0 8px 24px rgba(10, 10, 10, 0.08);
+  --shadow-lg: 0 24px 56px rgba(10, 10, 10, 0.14);
 
   /* ---- Motion ----------------------------------------------------------------*/
   --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
@@ -94,23 +98,28 @@
   --nav-height: 72px;
 }
 
-/* ---- Dark theme (Theme Toggle) --------------------------------------------- */
+/* ---- Dark theme (Theme Toggle) ---------------------------------------------
+   In dark mode the page background is true near-black, matching the logo's
+   own backing color almost exactly — this is the theme that looks most like
+   the logo artwork itself.
+------------------------------------------------------------------------------*/
 [data-theme="dark"] {
-  --color-bg: #0b1420;
-  --color-surface: #101c2c;
-  --color-border: #223349;
-  --color-text: #e7ecf2;
-  --color-text-muted: #93a1b3;
-  --color-brand: #6d93c9;
+  --color-bg: #050505;
+  --color-surface: #131313;
+  --color-border: #272727;
+  --color-text: #f2f2f2;
+  --color-text-muted: #9a9a9a;
+  --color-brand: #4a8fff;
   --color-brand-strong: #ffffff;
-  --color-accent: #7fa8e0;
-  --color-privacy: #59c79c;
-  --color-privacy-bg: rgba(89, 199, 156, 0.12);
-  --color-progress-bg: #182739;
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.32);
-  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.4);
-  --focus-ring: #7fa8e0;
+  --color-brand-hover: #79aeff;
+  --color-accent: #4a8fff;
+  --color-privacy: #4a8fff;
+  --color-privacy-bg: rgba(74, 143, 255, 0.14);
+  --color-progress-bg: #1a1a1a;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.46);
+  --focus-ring: #4a8fff;
 }
 
 @media (prefers-reduced-motion: reduce) {

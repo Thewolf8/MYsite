@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640" role="img" aria-label="Today view">
   <rect width="360" height="640" fill="#f4f6f8"/>
-  <rect x="0" y="0" width="360" height="64" fill="#14294a"/>
+  <rect x="0" y="0" width="360" height="64" fill="#17181a"/>
   <text x="24" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Quiet Tasks</text>
-  <rect x="24" y="96" width="24" height="24" rx="6" fill="none" stroke="#2f8f6e" stroke-width="3"/>
+  <rect x="24" y="96" width="24" height="24" rx="6" fill="none" stroke="#1868f8" stroke-width="3"/>
   <rect x="60" y="100" width="276" height="16" rx="4" fill="#dde2e8"/>
-  <rect x="24" y="144" width="24" height="24" rx="6" fill="none" stroke="#2f8f6e" stroke-width="3"/>
+  <rect x="24" y="144" width="24" height="24" rx="6" fill="none" stroke="#1868f8" stroke-width="3"/>
   <rect x="60" y="148" width="230" height="16" rx="4" fill="#dde2e8"/>
-  <rect x="24" y="192" width="24" height="24" rx="6" fill="#2f8f6e"/>
+  <rect x="24" y="192" width="24" height="24" rx="6" fill="#1868f8"/>
   <rect x="60" y="196" width="200" height="16" rx="4" fill="#e9edf1"/>
   <text x="180" y="620" font-family="Arial, sans-serif" font-size="12" fill="#a7afb9" text-anchor="middle">Today view — placeholder</text>
 </svg>

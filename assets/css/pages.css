@@ -17,8 +17,8 @@
 .hero__device {
   width: 220px; height: 440px;
   border-radius: 34px;
-  background: linear-gradient(160deg, var(--color-navy-700), var(--color-navy-900));
-  border: 6px solid var(--color-navy-900);
+  background: linear-gradient(160deg, var(--color-ink-700), var(--color-ink-900));
+  border: 6px solid var(--color-ink-900);
   box-shadow: var(--shadow-lg);
   position: relative;
   display: flex; align-items: center; justify-content: center;

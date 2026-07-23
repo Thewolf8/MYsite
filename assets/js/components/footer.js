@@ -1,5 +1,5 @@
 import { t, translateSubtree } from '../i18n.js';
-import { getOrganization } from '../org.js';
+import { getOrganization, brandNameHtml } from '../org.js';
 import { ICON_GITHUB, ICON_LINKEDIN, ICON_X, ICON_TELEGRAM, ICON_EMAIL, ICON_WEBSITE } from '../icons.js';
 
 const SOCIAL_ICONS = {
@@ -20,7 +20,7 @@ export async function renderFooter(mount) {
         <div>
           <div class="footer__brand">
             ${org.logoMark ? `<img src="${org.logoMark}" alt="" width="24" height="24">` : ''}
-            <span>${org.name || 'LocalLab'}</span>
+            <span>${brandNameHtml(org.name || 'LocalLab')}</span>
           </div>
           <p data-i18n="footer.tagline">Software that stays on your device.</p>
           ${org.email ? `<p><a href="mailto:${org.email}">${org.email}</a></p>` : ''}

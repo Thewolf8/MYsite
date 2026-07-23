@@ -1,8 +1,8 @@
 {
   "name": "LocalLab",
   "tagline": "Local-first Android software",
-  "logo": "assets/img/logo-placeholder.svg",
-  "logoMark": "assets/img/logo-mark.svg",
+  "logo": "assets/img/logo-full.png",
+  "logoMark": "assets/img/logo-mark.png",
   "email": "hello@example.com",
   "website": "https://example.com",
   "copyrightHolder": "LocalLab",
