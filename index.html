@@ -59,12 +59,26 @@
 <main id="main">
   <section class="container hero">
     <div class="reveal">
-      <p class="eyebrow" data-i18n="home.eyebrow">Local-first Android software</p>
+      <p class="eyebrow" data-i18n="home.eyebrow">Local-first apps for your home</p>
       <h1 data-i18n="home.title">Your apps. Your device. Nothing else.</h1>
-      <p class="lede" data-i18n="home.subtitle">LocalLab builds small, focused Android apps that do their job fully offline. No account to create, no server watching, no data quietly leaving your phone.</p>
+      <p class="lede" data-i18n="home.subtitle">LocalLab builds small, focused Android apps for the details of home life — medications, groceries, chores — fully offline. No account to create, no server watching, no data quietly leaving your phone.</p>
       <div class="hero__actions">
         <a class="btn btn--primary" href="applications.html" data-i18n="home.downloadApps">Download apps</a>
         <a class="btn btn--ghost" href="about.html" data-i18n="home.aboutButton">About LocalLab</a>
+      </div>
+      <div class="stats-strip">
+        <div class="stats-strip__item">
+          <span class="stats-strip__value" data-i18n="home.stats.0.value">0</span>
+          <span class="stats-strip__label" data-i18n="home.stats.0.label">Accounts required</span>
+        </div>
+        <div class="stats-strip__item">
+          <span class="stats-strip__value" data-i18n="home.stats.1.value">0</span>
+          <span class="stats-strip__label" data-i18n="home.stats.1.label">Trackers or analytics</span>
+        </div>
+        <div class="stats-strip__item">
+          <span class="stats-strip__value" data-i18n="home.stats.2.value">100%</span>
+          <span class="stats-strip__label" data-i18n="home.stats.2.label">Offline, always</span>
+        </div>
       </div>
     </div>
     <div class="hero__device-wrap reveal">
@@ -111,7 +125,7 @@
     </div>
   </section>
 
-  <section class="section section--tight section--muted">
+  <section class="section section--tight section--muted" id="latestSection">
     <div class="container">
       <div class="section-head reveal">
         <h2 data-i18n="home.latest.title">Latest release</h2>

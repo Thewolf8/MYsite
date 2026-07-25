@@ -1,0 +1,43 @@
+{
+  "name": "HomeCare Cabinet",
+  "shortDescription": "Track every cleaning supply in your home — what you have, how much, and where it is.",
+  "description": [
+    "HomeCare Cabinet keeps an inventory of your household cleaning supplies: quantities, storage locations, and expiry dates where they apply. It builds a shopping list automatically when something runs low or expires. Like FridgeTrack, it's being rebuilt from the ground up."
+  ],
+  "category": "home",
+  "tags": ["cleaning", "home", "supplies"],
+  "icon": "icon.svg",
+  "expectedFeatures": [
+    "Full inventory of cleaning supplies, with quantity and location",
+    "Expiry reminders where applicable",
+    "Automatic shopping list when supplies run low",
+    "Quick search across everything you have stored"
+  ],
+  "developmentProgress": 20,
+  "translations": {
+    "fr": {
+      "shortDescription": "Suivez tous les produits d'entretien de votre maison — ce que vous avez, en quelle quantité, et où.",
+      "description": [
+        "HomeCare Cabinet tient un inventaire de vos produits d'entretien ménager : quantités, emplacements de stockage, et dates de péremption le cas échéant. Il crée automatiquement une liste de courses quand un produit vient à manquer ou expire. Comme FridgeTrack, l'application est entièrement reconstruite."
+      ],
+      "expectedFeatures": [
+        "Inventaire complet des produits d'entretien, avec quantité et emplacement",
+        "Rappels de péremption le cas échéant",
+        "Liste de courses automatique quand un produit vient à manquer",
+        "Recherche rapide parmi tout ce que vous avez en stock"
+      ]
+    },
+    "ar": {
+      "shortDescription": "تتبّع كل مواد التنظيف في منزلك — ما تملكه، وكميته، ومكانه.",
+      "description": [
+        "يحتفظ HomeCare Cabinet بجرد لمواد التنظيف المنزلية: الكميات، أماكن التخزين، وتواريخ انتهاء الصلاحية عند وجودها. ينشئ قائمة مشتريات تلقائيًا عند نفاد إحدى المواد أو انتهاء صلاحيتها. مثل FridgeTrack، يُعاد بناء التطبيق بالكامل."
+      ],
+      "expectedFeatures": [
+        "جرد كامل لمواد التنظيف، مع الكمية والمكان",
+        "تذكيرات انتهاء الصلاحية عند وجودها",
+        "قائمة مشتريات تلقائية عند نفاد إحدى المواد",
+        "بحث سريع بين كل ما تخزّنه"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="HomeCare Cabinet">
+  <rect width="96" height="96" rx="22" fill="#17181a"/>
+  <rect x="34" y="34" width="26" height="42" rx="6" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <rect x="40" y="24" width="10" height="12" rx="2" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <path d="M50 26h10l4 6" stroke="#1868f8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

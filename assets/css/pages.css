@@ -4,13 +4,47 @@
 
 /* ---- Hero ------------------------------------------------------------------*/
 .hero {
+  position: relative;
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
   gap: var(--space-8);
   padding-block: var(--space-9);
+  isolation: isolate;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -10%;
+  inset-inline-end: -10%;
+  width: 60%;
+  aspect-ratio: 1;
+  background: radial-gradient(circle, color-mix(in srgb, var(--color-accent) 22%, transparent) 0%, transparent 70%);
+  z-index: -1;
+  pointer-events: none;
 }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-4); margin-top: var(--space-6); }
+
+.stats-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-7);
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-border);
+}
+.stats-strip__item { min-width: 120px; }
+.stats-strip__value {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-2xl);
+  color: var(--color-accent);
+  line-height: 1;
+  display: block;
+  margin-bottom: var(--space-2);
+}
+.stats-strip__label { font-size: var(--text-sm); color: var(--color-text-muted); }
+@media (max-width: 900px) { .stats-strip { justify-content: center; } }
 
 /* Device graphic + signature containment rings */
 .hero__device-wrap { display: flex; justify-content: center; }
@@ -51,8 +85,13 @@
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); }
 .step { padding: var(--space-6); }
 .step__num {
-  font-family: var(--font-mono); font-weight: 700; color: var(--color-privacy);
-  font-size: var(--text-sm); margin-bottom: var(--space-3); display: block;
+  font-family: var(--font-mono); font-weight: 700; color: var(--color-white);
+  background: var(--color-accent);
+  font-size: var(--text-sm);
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: var(--space-4);
 }
 @media (max-width: 760px) { .steps { grid-template-columns: 1fr; } }
 
@@ -123,7 +162,18 @@
 /* ---- About / Privacy value grids --------------------------------------------------*/
 .value-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-5); }
 .value-card { padding: var(--space-6); }
-.value-card .icon { color: var(--color-privacy); width: 28px; height: 28px; margin-bottom: var(--space-4); }
+.icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--color-privacy-bg);
+  color: var(--color-privacy);
+  margin-bottom: var(--space-4);
+}
+.icon-badge svg { width: 24px; height: 24px; }
 @media (max-width: 760px) { .value-grid { grid-template-columns: 1fr; } }
 
 .story { max-width: 720px; }

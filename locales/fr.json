@@ -52,12 +52,17 @@
     "zeroRequests": "Ce site n'effectue aucune requête réseau vers un tiers."
   },
   "home": {
-    "eyebrow": "Logiciels Android locaux avant tout",
+    "eyebrow": "Des applications locales pour votre foyer",
     "title": "Vos applications. Votre appareil. Rien d'autre.",
-    "subtitle": "LocalLab conçoit des applications Android compactes et ciblées qui remplissent leur rôle entièrement hors ligne. Aucun compte à créer, aucun serveur qui observe, aucune donnée qui quitte discrètement votre téléphone.",
+    "subtitle": "LocalLab conçoit des applications Android compactes et ciblées pour les détails de la vie domestique — médicaments, courses, tâches ménagères — entièrement hors ligne. Aucun compte à créer, aucun serveur qui observe, aucune donnée qui quitte discrètement votre téléphone.",
     "downloadApps": "Télécharger les applications",
     "aboutButton": "À propos de LocalLab",
     "deviceCaption": "0 requête envoyée",
+    "stats": [
+      { "value": "0", "label": "Compte requis" },
+      { "value": "0", "label": "Traceur ou analyse" },
+      { "value": "100%", "label": "Hors ligne, toujours" }
+    ],
     "howItWorks": {
       "eyebrow": "Comment ça marche",
       "title": "Trois étapes, sans exception",
@@ -96,10 +101,8 @@
       "all": "Toutes",
       "published": "Publiées",
       "development": "En développement",
-      "utilities": "Utilitaires",
-      "productivity": "Productivité",
-      "education": "Éducation",
-      "tools": "Outils"
+      "health": "Santé",
+      "home": "Maison"
     }
   },
   "appDetails": {
@@ -138,7 +141,7 @@
     "offlineTitle": "Pourquoi le hors ligne d'abord",
     "offlineBody": "Le hors-ligne avant tout n'est pas un argument marketing — c'est une contrainte de conception qui change ce que nous pouvons construire. Elle exclut les comptes, les régies publicitaires et les tableaux de bord d'analyse par construction, et non par simple politique. Une fonctionnalité qui dépend d'un serveur est une fonctionnalité qui peut être coupée, vendue ou réquisitionnée. Une fonctionnalité qui ne dépend que de votre appareil ne peut être aucune de ces choses.",
     "storyTitle": "Comment LocalLab a commencé",
-    "storyBody": "LocalLab a commencé comme une poignée d'outils personnels conçus pour résoudre des désagréments quotidiens sans confier, en plus, une copie de ces données à une nouvelle entreprise. Des notes, de petits suivis, des utilitaires rapides — le genre d'application qui n'a pas besoin d'une entreprise derrière elle, juste d'un appareil dans votre poche. Les publier était une façon de rendre ce même choix accessible à quiconque le souhaitait.",
+    "storyBody": "LocalLab a commencé avec une armoire à pharmacie. Suivre les médicaments qui venaient à manquer, ceux qui étaient périmés, et l'heure de la prochaine dose signifiait soit un tableur que personne ne mettait à jour, soit une application de santé qui exigeait un compte et une synchronisation cloud avant même de s'ouvrir. Construire un petit outil sur l'appareil a été plus rapide que de remplir ce formulaire d'inscription — et il n'a jamais demandé où allaient les données, puisqu'elles ne quittaient jamais le téléphone. La même approche a été réutilisée : pour suivre la consommation d'eau, pour empêcher le réfrigérateur et le garde-manger de tourner à l'expérience scientifique, pour savoir quels produits d'entretien restaient réellement dans le placard. Rien de tout cela n'avait besoin d'un serveur. Tout cela était discrètement personnel. LocalLab, c'est cette même idée, publiée pour quiconque veut que les détails de son foyer restent tout aussi privés.",
     "values": [
       {
         "title": "Confidentialité par construction",

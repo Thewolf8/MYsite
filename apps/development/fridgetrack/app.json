@@ -1,0 +1,43 @@
+{
+  "name": "FridgeTrack",
+  "shortDescription": "Keep track of everything in your fridge, freezer, and pantry — before it goes to waste.",
+  "description": [
+    "FridgeTrack logs every item you keep at home — in the fridge, the freezer, or the pantry — along with quantity and expiry date. It flags what's about to go bad and builds a shopping list automatically once something runs out or expires. It's being rebuilt from the ground up to fix issues in the current version."
+  ],
+  "category": "home",
+  "tags": ["food", "kitchen", "home", "groceries"],
+  "icon": "icon.svg",
+  "expectedFeatures": [
+    "Track fridge, freezer, and pantry items in one place",
+    "Expiry-date alerts before food goes to waste",
+    "Quantity tracking for everything you log",
+    "Automatic shopping list when items run out or expire"
+  ],
+  "developmentProgress": 20,
+  "translations": {
+    "fr": {
+      "shortDescription": "Gardez une trace de tout ce qu'il y a dans votre réfrigérateur, congélateur et garde-manger — avant que ça ne se perde.",
+      "description": [
+        "FridgeTrack enregistre chaque article que vous gardez à la maison — au réfrigérateur, au congélateur ou dans le garde-manger — avec sa quantité et sa date de péremption. Il signale ce qui est sur le point de se gâter et crée automatiquement une liste de courses dès qu'un article vient à manquer ou expire. L'application est entièrement reconstruite pour corriger les problèmes de la version actuelle."
+      ],
+      "expectedFeatures": [
+        "Suivi du réfrigérateur, du congélateur et du garde-manger en un seul endroit",
+        "Alertes de péremption avant que la nourriture ne se perde",
+        "Suivi des quantités pour chaque article enregistré",
+        "Liste de courses automatique quand un article manque ou expire"
+      ]
+    },
+    "ar": {
+      "shortDescription": "تتبّع كل ما في ثلاجتك ومجمّدتك ومخزنك — قبل أن يفسد.",
+      "description": [
+        "يسجّل FridgeTrack كل ما تحتفظ به في المنزل — في الثلاجة أو المجمّدة أو المخزن — مع الكمية وتاريخ انتهاء الصلاحية. ينبّهك لما يوشك على الفساد، وينشئ قائمة مشتريات تلقائيًا عند نفاذ أو انتهاء صلاحية أحد الأصناف. يُعاد بناء التطبيق بالكامل حاليًا لإصلاح مشاكل النسخة الحالية."
+      ],
+      "expectedFeatures": [
+        "تتبّع الثلاجة والمجمّدة والمخزن في مكان واحد",
+        "تنبيهات انتهاء الصلاحية قبل فساد الطعام",
+        "تتبّع الكميات لكل صنف مسجّل",
+        "قائمة مشتريات تلقائية عند نفاذ أو انتهاء صلاحية الأصناف"
+      ]
+    }
+  }
+}

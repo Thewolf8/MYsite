@@ -56,14 +56,15 @@ Then open `http://localhost:8080`.
 ├── apps/
 │   ├── published/
 │   │   ├── index.json         Generated — do not edit by hand
-│   │   ├── local-notes/
-│   │   │   ├── app.json       All of this app's content lives here
-│   │   │   ├── icon.svg
-│   │   │   └── screenshots/
-│   │   └── quiet-tasks/…
+│   │   └── homemed-cabinet/
+│   │       ├── app.json       All of this app's content lives here
+│   │       ├── icon.svg
+│   │       └── screenshots/
 │   └── development/
 │       ├── index.json         Generated — do not edit by hand
-│       └── privacy-vault/…
+│       ├── aquaflow/…
+│       ├── fridgetrack/…
+│       └── homecare-cabinet/…
 │
 ├── scripts/
 │   └── generate-apps-index.js Regenerates the two index.json files above
@@ -99,7 +100,7 @@ boots the page.
 
 1. Duplicate an existing folder as a starting point, e.g.:
    ```bash
-   cp -r apps/published/local-notes apps/published/my-new-app
+   cp -r apps/published/homemed-cabinet apps/published/my-new-app
    ```
 2. Edit `apps/published/my-new-app/app.json` (see the field reference
    below). Replace `icon.svg` and the files in `screenshots/`.
@@ -136,7 +137,7 @@ script is idempotent and safe to re-run any time.
 | `description` | string[] | One paragraph per array item |
 | `version` | string | e.g. `"2.4.1"` |
 | `status` | `"published"` \| `"beta"` | Controls the status badge |
-| `category` | string | Must match a filter: `utilities`, `productivity`, `education`, `tools` (add more filter labels in the locale files if you introduce a new category) |
+| `category` | string | Must match a filter: `health`, `home` (add more filter labels in the locale files if you introduce a new category) |
 | `tags` | string[] | Searchable keywords |
 | `icon` | string | Filename inside the app's own folder |
 | `screenshots` | string[] | Filenames inside `screenshots/`, in display order |
@@ -150,6 +151,7 @@ script is idempotent and safe to re-run any time.
 | `supportedLanguages` | string[] | e.g. `["en","fr","ar"]` |
 | `featured` | boolean | Shows the app in the Home page's Featured section |
 | `privacyBadges` | string[] | Any of `offline`, `noTracking`, `noAccount`, `openSource` |
+| `translations` | object | Optional. Per-language overrides — see below |
 
 ### `app.json` field reference (in-development apps)
 
@@ -159,6 +161,53 @@ script is idempotent and safe to re-run any time.
 | `expectedFeatures` | string[] | Shown as a checklist |
 | `developmentProgress` | number (0–100) | Drives the progress bar |
 | `expectedRelease` | string | Free-form, e.g. `"Q1 2027"` — omit if unknown |
+| `translations` | object | Optional. Per-language overrides — see below |
+
+### Translating an app's own content
+
+The UI chrome (nav, buttons, labels, FAQ, static page copy) always translates,
+because it lives in `locales/*.json`. An app's own content (its name,
+description, features, changelog, etc.) lives in that app's `app.json` and is
+only translated if you add a `translations` block for it:
+
+```json
+{
+  "name": "HomeMed Cabinet",
+  "shortDescription": "Track every medication in your home — doses, quantities, and expiry dates — all offline.",
+  "...": "... every other base field ...",
+  "translations": {
+    "fr": {
+      "shortDescription": "Suivez tous les médicaments de votre foyer..."
+    },
+    "ar": {
+      "shortDescription": "تتبّع كل أدوية منزلك..."
+    }
+  }
+}
+```
+
+Note: the examples above leave `name` untranslated on purpose — a real
+product name (like an app's name on a store listing) usually stays the same
+across languages. Add a translated `name` too if you'd rather localize it;
+the fallback behavior works the same either way.
+
+Rules:
+- **Every field is optional and independent.** Translate as much or as
+  little as you want per language — anything you don't include in a
+  language's block simply falls back to the base (English) field, so
+  nothing ever renders blank.
+- **Nested fields (`description`, `features`, `permissions`, `changelog`,
+  `downloads`) replace the whole array**, not item-by-item. If you translate
+  `changelog`, include the full array with the same `version`/`date` values
+  as the base — only the `notes` text actually needs to change.
+- **Icons and screenshots are not translated** — they're the same image
+  files for every language. If a screenshot contains on-screen text you want
+  localized, that's a per-app design decision outside this system (e.g. ship
+  language-specific screenshot files and swap the `screenshots` array inside
+  a translation block).
+- The sample apps included in this project (`homemed-cabinet`, `aquaflow`,
+  `fridgetrack`, `homecare-cabinet`) ship with full French and Arabic
+  translations already, as a working example to copy from.
 
 ---
 

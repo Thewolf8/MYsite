@@ -6,6 +6,7 @@ import { t, translateSubtree } from '../i18n.js';
 
 const featuredMount = document.getElementById('featuredApps');
 const latestMount = document.getElementById('latestApp');
+const latestSection = document.getElementById('latestSection');
 
 function pickFeatured(apps) {
   const flagged = apps.filter((a) => a.featured);
@@ -41,7 +42,8 @@ async function render() {
     const apps = await getPublishedApps();
     if (featuredMount) featuredMount.innerHTML = pickFeatured(apps).map(appCardHtml).join('');
     if (featuredMount) translateSubtree(featuredMount);
-    renderLatest(pickLatest(apps));
+    if (latestSection) latestSection.hidden = apps.length <= 1;
+    if (apps.length > 1) renderLatest(pickLatest(apps));
   } catch (err) {
     console.error(err);
     if (featuredMount) featuredMount.innerHTML = `<p class="empty-state">${t('common.noResults')}</p>`;

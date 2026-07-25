@@ -20,10 +20,8 @@ const STATUS_OPTIONS = [
 ];
 const CATEGORY_OPTIONS = [
   { value: 'all', key: 'applications.filters.all' },
-  { value: 'utilities', key: 'applications.filters.utilities' },
-  { value: 'productivity', key: 'applications.filters.productivity' },
-  { value: 'education', key: 'applications.filters.education' },
-  { value: 'tools', key: 'applications.filters.tools' },
+  { value: 'health', key: 'applications.filters.health' },
+  { value: 'home', key: 'applications.filters.home' },
 ];
 
 function renderPills(mount, options, groupName) {

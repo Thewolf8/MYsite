@@ -15,6 +15,16 @@
 // directory-listing endpoint, so a manifest is the only host-agnostic way
 // to discover folders at runtime. Read scripts/generate-apps-index.js for
 // details.
+//
+// Translating an app's own content (name, description, features, etc.) is
+// optional and per-field: add a top-level "translations" object to that
+// app's app.json, keyed by locale code, containing only the fields you've
+// translated:
+//   "translations": { "fr": { "name": "...", "shortDescription": "..." } }
+// Any field not present in the current language's translation block simply
+// falls back to the app's base (English) field — nothing goes blank.
+
+import { getLang } from './i18n.js';
 
 const cache = { published: null, development: null };
 
@@ -52,12 +62,22 @@ async function loadCollection(kind) {
   return apps;
 }
 
-export function getPublishedApps() {
-  return loadCollection('published');
+/** Overlays the current language's translation block (if any) on top of the
+ *  app's base fields. Fields missing from the translation fall back to the
+ *  base (English) value automatically, since this is a shallow merge. */
+function localizeApp(app, lang) {
+  const override = app.translations && app.translations[lang];
+  return override ? { ...app, ...override } : app;
 }
 
-export function getDevelopmentApps() {
-  return loadCollection('development');
+export async function getPublishedApps() {
+  const apps = await loadCollection('published');
+  return apps.map((app) => localizeApp(app, getLang()));
+}
+
+export async function getDevelopmentApps() {
+  const apps = await loadCollection('development');
+  return apps.map((app) => localizeApp(app, getLang()));
 }
 
 export async function getPublishedAppBySlug(slug) {

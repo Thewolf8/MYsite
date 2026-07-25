@@ -1,5 +1,7 @@
 {
   "apps": [
-    "privacy-vault"
+    "aquaflow",
+    "fridgetrack",
+    "homecare-cabinet"
   ]
 }

@@ -1,0 +1,130 @@
+{
+  "name": "HomeMed Cabinet",
+  "shortDescription": "Track every medication in your home — doses, quantities, and expiry dates — all offline.",
+  "description": [
+    "HomeMed Cabinet keeps a complete record of your household's medicine cabinet: what you have, how much is left, and when each one expires. No more digging through boxes to check if something's still good, or realizing a prescription ran out mid-course.",
+    "Set a reminder for each medication and HomeMed Cabinet will alert you when it's time for a dose. Every dose you take (or skip) is logged automatically, building a simple history you can look back on — useful for yourself or for a doctor's visit.",
+    "When you need a full picture — for a pharmacy refill, a family member, or a caregiver — export your entire medicine cabinet in one tap."
+  ],
+  "version": "1.5.0",
+  "status": "published",
+  "category": "health",
+  "tags": ["medication", "health", "reminders", "home"],
+  "icon": "icon.svg",
+  "screenshots": ["screenshots/1.svg", "screenshots/2.svg", "screenshots/3.svg"],
+  "features": [
+    "Full inventory of every medication, with quantity and expiry date",
+    "Dose reminders that alert you exactly when it's time",
+    "Automatic dose history — what was taken, and when",
+    "At-a-glance status for what's low, expiring soon, or expired",
+    "One-tap export of your full medicine cabinet"
+  ],
+  "permissions": [
+    { "name": "Storage", "reason": "To save your medicine cabinet and dose history on your device." },
+    { "name": "Alarms & reminders", "reason": "To alert you at the dose times you set for each medication." }
+  ],
+  "changelog": [
+    {
+      "version": "1.5.0",
+      "date": "2026-06-01",
+      "notes": ["Added one-tap export for the full medicine cabinet", "Improved expiry-date warnings"]
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-03-15",
+      "notes": ["Added a dose history log", "Added low-quantity warnings"]
+    },
+    {
+      "version": "1.3.0",
+      "date": "2025-11-20",
+      "notes": ["Added dose reminders and alarms", "Faster search across large cabinets"]
+    }
+  ],
+  "downloads": [{ "label": "Download APK", "url": "#", "platform": "android" }],
+  "developerNotes": "HomeMed Cabinet started as a way to stop finding expired medication at the back of a drawer. Dose tracking and export came later, once it was clear a simple inventory wasn't enough — knowing what was actually taken mattered just as much as knowing what was in stock. Development continues, with more additions planned.",
+  "privacyNotes": "Medication data is about as personal as data gets, so HomeMed Cabinet keeps all of it — inventory, doses, history — in the app's private storage only. Nothing is uploaded anywhere, even when you export a copy for yourself.",
+  "releaseDate": "2026-06-01",
+  "supportedLanguages": ["en", "fr", "ar"],
+  "featured": true,
+  "privacyBadges": ["offline", "noTracking", "noAccount"],
+  "translations": {
+    "fr": {
+      "shortDescription": "Suivez tous les médicaments de votre foyer — doses, quantités et dates de péremption — entièrement hors ligne.",
+      "description": [
+        "HomeMed Cabinet tient un registre complet de l'armoire à pharmacie de votre foyer : ce que vous avez, ce qu'il en reste, et quand chaque médicament expire. Fini de fouiller dans les boîtes pour vérifier si quelque chose est encore bon, ou de réaliser qu'une ordonnance est épuisée en plein traitement.",
+        "Définissez un rappel pour chaque médicament et HomeMed Cabinet vous alertera quand il est temps de prendre une dose. Chaque dose prise (ou manquée) est enregistrée automatiquement, constituant un historique simple que vous pouvez consulter — utile pour vous-même ou pour une visite chez le médecin.",
+        "Quand vous avez besoin d'une vue d'ensemble — pour un renouvellement en pharmacie, un membre de la famille, ou un aidant — exportez toute votre armoire à pharmacie en un geste."
+      ],
+      "features": [
+        "Inventaire complet de chaque médicament, avec quantité et date de péremption",
+        "Rappels de dose qui vous alertent exactement au bon moment",
+        "Historique automatique des doses — ce qui a été pris, et quand",
+        "Aperçu instantané de ce qui est bas, bientôt périmé, ou expiré",
+        "Export en un geste de toute votre armoire à pharmacie"
+      ],
+      "permissions": [
+        { "name": "Stockage", "reason": "Pour enregistrer votre armoire à pharmacie et l'historique des doses sur votre appareil." },
+        { "name": "Alarmes et rappels", "reason": "Pour vous alerter aux heures de prise que vous définissez pour chaque médicament." }
+      ],
+      "changelog": [
+        {
+          "version": "1.5.0",
+          "date": "2026-06-01",
+          "notes": ["Ajout de l'export en un geste de toute l'armoire à pharmacie", "Amélioration des alertes de date de péremption"]
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-03-15",
+          "notes": ["Ajout de l'historique des doses", "Ajout des alertes de quantité basse"]
+        },
+        {
+          "version": "1.3.0",
+          "date": "2025-11-20",
+          "notes": ["Ajout des rappels et alarmes de dose", "Recherche plus rapide dans les grandes armoires"]
+        }
+      ],
+      "downloads": [{ "label": "Télécharger l'APK", "url": "#", "platform": "android" }],
+      "developerNotes": "HomeMed Cabinet a commencé comme un moyen d'arrêter de retrouver des médicaments périmés au fond d'un tiroir. Le suivi des doses et l'export sont venus plus tard, une fois clair qu'un simple inventaire ne suffisait pas — savoir ce qui avait réellement été pris comptait tout autant que savoir ce qui était en stock. Le développement continue, avec d'autres ajouts prévus.",
+      "privacyNotes": "Les données de médication sont parmi les plus personnelles qui soient, donc HomeMed Cabinet conserve tout — inventaire, doses, historique — uniquement dans le stockage privé de l'application. Rien n'est téléversé nulle part, même lorsque vous exportez une copie pour vous-même."
+    },
+    "ar": {
+      "shortDescription": "تتبّع كل أدوية منزلك — الجرعات والكميات وتواريخ الانتهاء — بالكامل دون اتصال بالإنترنت.",
+      "description": [
+        "يحتفظ HomeMed Cabinet بسجل كامل لخزانة أدوية منزلك: ما تملكه، والكمية المتبقية، وموعد انتهاء صلاحية كل دواء. لا مزيد من البحث في العلب للتحقق مما إذا كان الدواء لا يزال صالحًا، أو اكتشاف أن الوصفة نفدت في منتصف العلاج.",
+        "حدّد تذكيرًا لكل دواء وسيُنبّهك HomeMed Cabinet عند حلول موعد الجرعة. تُسجَّل كل جرعة تأخذها (أو تفوّتها) تلقائيًا، لتكوين سجل بسيط يمكنك الرجوع إليه — مفيد لك شخصيًا أو لزيارة الطبيب.",
+        "عندما تحتاج صورة كاملة — لتجديد وصفة من الصيدلية، أو لأحد أفراد الأسرة، أو لمقدم رعاية — صدّر خزانة أدويتك بالكامل بلمسة واحدة."
+      ],
+      "features": [
+        "جرد كامل لكل دواء، مع الكمية وتاريخ الانتهاء",
+        "تذكيرات بالجرعات تنبّهك في الوقت المحدد تمامًا",
+        "سجل تلقائي للجرعات — ما أُخذ، ومتى",
+        "نظرة سريعة على ما هو منخفض، أو قارب على الانتهاء، أو منتهي الصلاحية",
+        "تصدير خزانة أدويتك بالكامل بلمسة واحدة"
+      ],
+      "permissions": [
+        { "name": "التخزين", "reason": "لحفظ خزانة أدويتك وسجل الجرعات على جهازك." },
+        { "name": "المنبهات والتذكيرات", "reason": "لتنبيهك في أوقات الجرعات التي تحددها لكل دواء." }
+      ],
+      "changelog": [
+        {
+          "version": "1.5.0",
+          "date": "2026-06-01",
+          "notes": ["إضافة تصدير خزانة الأدوية بالكامل بلمسة واحدة", "تحسين تنبيهات تاريخ انتهاء الصلاحية"]
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-03-15",
+          "notes": ["إضافة سجل الجرعات", "إضافة تنبيهات انخفاض الكمية"]
+        },
+        {
+          "version": "1.3.0",
+          "date": "2025-11-20",
+          "notes": ["إضافة تذكيرات ومنبهات الجرعات", "بحث أسرع في الخزانات الكبيرة"]
+        }
+      ],
+      "downloads": [{ "label": "تنزيل ملف APK", "url": "#", "platform": "android" }],
+      "developerNotes": "بدأ HomeMed Cabinet كوسيلة لوقف اكتشاف أدوية منتهية الصلاحية في عمق أحد الأدراج. جاء تتبع الجرعات والتصدير لاحقًا، بعد أن اتضح أن الجرد البسيط وحده لا يكفي — معرفة ما أُخذ فعليًا كانت لا تقل أهمية عن معرفة ما هو متوفر. التطوير مستمر، مع إضافات أخرى مخطط لها.",
+      "privacyNotes": "بيانات الأدوية من أكثر البيانات خصوصية على الإطلاق، لذا يحتفظ HomeMed Cabinet بكل شيء — الجرد، الجرعات، السجل — في التخزين الخاص بالتطبيق فقط. لا شيء يُرفع إلى أي مكان، حتى عند تصدير نسخة لنفسك."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640" role="img" aria-label="Export cabinet">
+  <rect width="360" height="640" fill="#f4f6f8"/>
+  <rect x="0" y="0" width="360" height="64" fill="#17181a"/>
+  <text x="24" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Export</text>
+  <rect x="24" y="96" width="312" height="220" rx="12" fill="#ffffff" stroke="#dde2e8"/>
+  <rect x="48" y="120" width="180" height="14" rx="4" fill="#dde2e8"/>
+  <rect x="48" y="146" width="264" height="1" fill="#e9edf1"/>
+  <rect x="48" y="164" width="140" height="12" rx="4" fill="#e9edf1"/>
+  <rect x="48" y="188" width="200" height="12" rx="4" fill="#e9edf1"/>
+  <rect x="48" y="212" width="160" height="12" rx="4" fill="#e9edf1"/>
+  <rect x="48" y="236" width="220" height="12" rx="4" fill="#e9edf1"/>
+  <rect x="48" y="268" width="264" height="1" fill="#e9edf1"/>
+  <rect x="48" y="286" width="100" height="14" rx="4" fill="#dde2e8"/>
+  <rect x="60" y="350" width="240" height="48" rx="24" fill="#1868f8"/>
+  <text x="180" y="620" font-family="Arial, sans-serif" font-size="12" fill="#a7afb9" text-anchor="middle">Export summary — placeholder</text>
+</svg>

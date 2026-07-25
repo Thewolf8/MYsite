@@ -52,12 +52,17 @@
     "zeroRequests": "This site makes zero third-party network requests."
   },
   "home": {
-    "eyebrow": "Local-first Android software",
+    "eyebrow": "Local-first apps for your home",
     "title": "Your apps. Your device. Nothing else.",
-    "subtitle": "LocalLab builds small, focused Android apps that do their job fully offline. No account to create, no server watching, no data quietly leaving your phone.",
+    "subtitle": "LocalLab builds small, focused Android apps for the details of home life — medications, groceries, chores — fully offline. No account to create, no server watching, no data quietly leaving your phone.",
     "downloadApps": "Download apps",
     "aboutButton": "About LocalLab",
     "deviceCaption": "0 requests sent",
+    "stats": [
+      { "value": "0", "label": "Accounts required" },
+      { "value": "0", "label": "Trackers or analytics" },
+      { "value": "100%", "label": "Offline, always" }
+    ],
     "howItWorks": {
       "eyebrow": "How it works",
       "title": "Three steps, no exceptions",
@@ -96,10 +101,8 @@
       "all": "All",
       "published": "Published",
       "development": "In development",
-      "utilities": "Utilities",
-      "productivity": "Productivity",
-      "education": "Education",
-      "tools": "Tools"
+      "health": "Health",
+      "home": "Home"
     }
   },
   "appDetails": {
@@ -138,7 +141,7 @@
     "offlineTitle": "Why offline-first",
     "offlineBody": "Offline-first isn't a marketing angle — it's a design constraint that changes what we can build. It rules out accounts, ad networks and analytics dashboards by construction, not by policy. A feature that depends on a server is a feature that can be switched off, sold, or subpoenaed. A feature that only depends on your device can't be any of those things.",
     "storyTitle": "How LocalLab started",
-    "storyBody": "LocalLab began as a handful of personal tools built to solve everyday annoyances without handing yet another company a copy of the data behind them. Notes, small trackers, quick utilities — the kind of app that doesn't need a company behind it, just a device in your pocket. Publishing them was a way to make that same choice available to anyone who wanted it.",
+    "storyBody": "LocalLab started with a medicine cabinet. Tracking which medications were running low, which had expired, and when the next dose was due meant either a spreadsheet nobody kept updated, or a health app that wanted an account and a cloud sync before it would even open. Building a small on-device tool instead was faster than filling out that sign-up form — and it never once asked where the data was going, because it never left the phone. The same approach kept getting reused: for tracking water intake, for keeping the fridge and pantry from turning into a science experiment, for knowing what cleaning supplies were actually left in the cabinet. None of it needed a server. All of it was quietly personal. LocalLab is that same idea, published for anyone who wants their home's details to stay exactly that private.",
     "values": [
       {
         "title": "Privacy by construction",

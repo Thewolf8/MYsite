@@ -1,0 +1,43 @@
+{
+  "name": "AquaFlow",
+  "shortDescription": "A simple water intake tracker you can export and share with a doctor.",
+  "description": [
+    "AquaFlow keeps a daily log of how much water you drink, entirely on your device. When you want a second opinion — from a doctor, a trainer, or just yourself — export your hydration history and share it however you like."
+  ],
+  "category": "health",
+  "tags": ["hydration", "health", "tracking"],
+  "icon": "icon.svg",
+  "expectedFeatures": [
+    "Daily water intake logging",
+    "Hydration history you can review over time",
+    "One-tap export to share with a doctor or anyone else",
+    "Simple daily reminders to drink water"
+  ],
+  "developmentProgress": 45,
+  "translations": {
+    "fr": {
+      "shortDescription": "Un suivi simple de votre consommation d'eau, exportable et partageable avec un médecin.",
+      "description": [
+        "AquaFlow tient un journal quotidien de votre consommation d'eau, entièrement sur votre appareil. Quand vous voulez un second avis — d'un médecin, d'un coach, ou simplement le vôtre — exportez votre historique d'hydratation et partagez-le comme bon vous semble."
+      ],
+      "expectedFeatures": [
+        "Journal quotidien de consommation d'eau",
+        "Historique d'hydratation consultable dans le temps",
+        "Export en un geste à partager avec un médecin ou toute autre personne",
+        "Rappels quotidiens simples pour boire de l'eau"
+      ]
+    },
+    "ar": {
+      "shortDescription": "متتبع بسيط لشرب الماء، قابل للتصدير والمشاركة مع طبيب.",
+      "description": [
+        "يحتفظ AquaFlow بسجل يومي لكمية الماء التي تشربها، بالكامل على جهازك. عندما ترغب برأي إضافي — من طبيب، أو مدرّب، أو حتى لنفسك — صدّر سجل ترطيبك وشاركه كما تشاء."
+      ],
+      "expectedFeatures": [
+        "تسجيل يومي لشرب الماء",
+        "سجل ترطيب يمكن مراجعته عبر الوقت",
+        "تصدير بلمسة واحدة لمشاركته مع طبيب أو أي شخص آخر",
+        "تذكيرات يومية بسيطة لشرب الماء"
+      ]
+    }
+  }
+}

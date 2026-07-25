@@ -146,9 +146,11 @@ function renderApp(app) {
 
 async function renderRelated(currentSlug) {
   const mount = document.getElementById('relatedApps');
+  const section = document.getElementById('relatedSection');
   if (!mount) return;
   const apps = await getPublishedApps();
   const related = apps.filter((a) => a.slug !== currentSlug).slice(0, 3);
+  if (section) section.hidden = related.length === 0;
   mount.innerHTML = related.map(appCardHtml).join('');
   translateSubtree(mount);
 }
